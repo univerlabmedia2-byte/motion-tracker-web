@@ -1,0 +1,16 @@
+{
+  "name": "motion-tracker-web",
+  "version": "1.0.0",
+  "description": "NEXUS - Motion Tracking System with hand recognition and particle visuals",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
